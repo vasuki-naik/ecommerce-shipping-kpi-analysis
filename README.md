@@ -75,6 +75,7 @@ WHERE o.order_status = 'delivered'
   AND c.customer_state IN ('SP', 'RJ', 'MG', 'MS')
 GROUP BY c.customer_state, DATE(o.order_purchase_timestamp)
 ORDER BY c.customer_state, order_date;
+```
 
 ## Visualizations
 
