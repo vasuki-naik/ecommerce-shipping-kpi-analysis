@@ -1,0 +1,16 @@
+product_category_name,total_orders,delayed_orders,delay_rate_pct,avg_product_weight_g,avg_delivery_days
+alimentos,102,21,20.6,473.0,5.3
+construcao_ferramentas_iluminacao,56,11,19.6,2803.0,7.6
+construcao_ferramentas_construcao,124,22,17.7,2498.0,7.2
+malas_acessorios,62,10,16.1,2443.0,6.6
+papelaria,158,25,15.8,2050.0,8.3
+brinquedos,151,23,15.2,1600.0,6.8
+eletrodomesticos,62,8,12.9,1224.0,8.9
+utilidades_domesticas,549,69,12.6,2655.0,6.8
+eletronicos,114,14,12.3,795.0,8.0
+cool_stuff,116,14,12.1,2458.0,8.6
+beleza_saude,765,92,12.0,967.0,7.9
+moveis_decoracao,341,39,11.4,2644.0,8.5
+automotivo,345,39,11.3,1168.0,7.3
+pet_shop,166,18,10.8,1974.0,7.4
+telefonia,240,25,10.4,348.0,9.2
