@@ -112,6 +112,7 @@ ORDER BY c.customer_state, order_date;
 | **Data Visualization** | Auto-generated charts via Matplotlib |
 
 ## Project Structure
+```
 📁 ecommerce-shipping-kpi-analysis/
 ├── 📁 data/                          # Raw CSVs (not committed to Git)
 ├── 📁 sql_queries/                   # 7 analytical SQL queries
@@ -129,7 +130,7 @@ ORDER BY c.customer_state, order_date;
 ├── 🐍 run_analysis.py                # Complete ETL + analysis pipeline
 ├── 🐍 create_charts.py               # Chart generation script
 └── 🐍 check_columns.py               # Database schema explorer
-
+```
 ## 🔧 Key Skills Demonstrated
 
 | Skill | Evidence |
